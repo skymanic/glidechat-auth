@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auth Redirect</title>
+</head>
+<body>
+<script>
+    // Wichtig: Hash übernehmen!
+    const hash = window.location.hash;
+    window.location.href = "streamchathub://auth" + hash;
+</script>
+</body>
+</html>
